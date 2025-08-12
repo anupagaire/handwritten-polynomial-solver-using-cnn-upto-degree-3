@@ -1,0 +1,156 @@
+/* ========== General ========== */
+QWidget {
+    background-color: #2c2c2c;
+    font-family: "Segoe UI", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #f0f0f0;
+}
+
+/* ========== Labels ========== */
+QLabel {
+    color: #f0f0f0;
+    font-size: 20px;
+}
+
+/* ========== Text Edit - Solution Display ========== */
+QTextEdit {
+    color: #f5f5f5;
+    background-color: #1e1e1e;
+    font-size: 22px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #444;
+}
+
+/* ========== Buttons ========== */
+QPushButton {
+    font-size: 18px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    margin: 6px 0;
+}
+
+/* 📂 Open button */
+QPushButton[text="📂 Open"] {
+    background-color: #5DADE2;
+    color: white;
+}
+QPushButton[text="📂 Open"]:hover {
+    background-color: #3498DB;
+}
+QPushButton[text="📂 Open"]:pressed {
+    background-color: #21618C;
+}
+
+/* 🧹 Clear button */
+QPushButton[text="🧹 Clear"] {
+    background-color: #EC7063;
+    color: white;
+}
+QPushButton[text="🧹 Clear"]:hover {
+    background-color: #E74C3C;
+}
+QPushButton[text="🧹 Clear"]:pressed {
+    background-color: #943126;
+}
+
+/* ✅ Solve button */
+QPushButton[text="✅ Solve"] {
+    background-color: #58D68D;
+    color: black;
+}
+QPushButton[text="✅ Solve"]:hover {
+    background-color: #28B463;
+}
+QPushButton[text="✅ Solve"]:pressed {
+    background-color: #1D8348;
+}
+
+/* 📜 History button */
+QPushButton[text="📜 History"] {
+    background-color: #F5B041;
+    color: black;
+}
+QPushButton[text="📜 History"]:hover {
+    background-color: #DC7633;
+}
+QPushButton[text="📜 History"]:pressed {
+    background-color: #A04000;
+}
+
+
+QRadioButton {
+    font-size: 18px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    background-color: #444;
+    color: #ddd;
+    margin-bottom: 8px;
+}
+QRadioButton::indicator {
+    width: 0;
+    height: 0;
+}
+QRadioButton:hover {
+    background-color: #555;
+}
+QRadioButton:checked {
+    background-color: #00BCD4;
+    color: #fff;
+}
+
+/* Drop area */
+QLabel#ImageLabel {
+    border: 2px dashed #888;
+    color: #bbb;
+}
+/* ==== HistoryWindow Styling ==== */
+
+QDialog {
+    background-color: #2b2b2b;
+    color: #f0f0f0;
+    font-size: 18px;
+}
+
+
+QTableView {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    gridline-color: #444;
+    font-size: 16px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    selection-background-color: #555;
+    selection-color: #fff;
+}
+
+QTableView::item:hover {
+    background-color: #3c3c3c;
+}
+
+/* Header row of the table */
+QHeaderView::section {
+    background-color: #444;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 6px;
+    border: 1px solid #555;
+}
+
+/* CLEAR button */
+QPushButton[text="CLEAR"] {
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 22px;
+    margin-top: 12px;
+    font-size: 18px;
+}
+QPushButton[text="CLEAR"]:hover {
+    background-color: #c0392b;
+}
+QPushButton[text="CLEAR"]:pressed {
+    background-color: #922b21;
+}
