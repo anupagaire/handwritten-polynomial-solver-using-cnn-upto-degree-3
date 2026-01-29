@@ -16,7 +16,8 @@ This project implements a system that recognizes and solves handwritten polynomi
 - OpenCV (image processing)  
 - TensorFlow / Keras (CNN model)  
 - SymPy (symbolic mathematics)  
-- PyQt5 (graphical user interface)  
+- PyQt5 (graphical user interface)
+<img width="1363" height="690" alt="1" src="https://github.com/user-attachments/assets/6011b600-6e07-4f25-a289-b9daa472b210" />
 
 ## Installation
 
